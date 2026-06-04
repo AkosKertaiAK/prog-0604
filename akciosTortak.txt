@@ -1,0 +1,64 @@
+Sajttorta (málnás);8100
+Citrom;3510
+Citrom;6660
+Legényfogó;3870
+Legényfogó;7380
+Három kívánság;5130
+Három kívánság;5130
+Dobos;8100
+Dobos;4230
+Csokoládémousse;3510
+Csokoládémousse;6660
+Oroszkrém;7380
+Oroszkrém;3870
+Trüffel;4860
+Tejszínes gyümölcsös (meggy);7380
+Tejszínes gyümölcsös (meggy);3870
+Sós karamella;4230
+Sós karamella;8100
+Rigó Jancsi;3510
+Rigó Jancsi;6660
+Tejszínes gyümölcsös (erdei gyümölcs);3870
+Tejszínes gyümölcsös (erdei gyümölcs);7380
+Ez+Az (csokoládé és gesztenye);8100
+Ez+Az (csokoládé és gesztenye);4230
+Málnás mascarpone;5130
+Ferrero;5130
+Csokoládémousse fényes csokoládéval;8280
+Csokoládémousse fényes csokoládéval;4410
+Lúdláb;8100
+Lúdláb;4230
+Sacher;7380
+Sacher;3870
+Eszterházy;7560
+Eszterházy;4050
+Pisztáciás-málnás mascarpone;5760
+Túrókrém gyümölccsel;6660
+Túrókrém gyümölccsel;3510
+Somlói;4860
+Palermo;6660
+Palermo;3510
+Ünnepi diótorta grillázzsal;5130
+Tejszínes gyümölcsös (málna);7380
+Tejszínes gyümölcsös (málna);3870
+Marcipános csokoládé;5130
+Szedres csokoládé;8100
+Szedres csokoládé;4230
+Mézeskalács;5130
+Tiramisu;4860
+Zalavári gesztenye;5130
+Danubius;3870
+Danubius;7380
+Alpesi karamell;7560
+Alpesi karamell;4050
+Puncs;3510
+Puncs;6660
+Oreo;5130
+Vintage;8910
+Feketeerdő;8100
+Feketeerdő;4230
+Rákóczi-túrós;3510
+Rákóczi-túrós;6660
+Dió;4230
+Dió;8100
+Mákos guba;4230
